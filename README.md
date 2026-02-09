@@ -41,6 +41,16 @@ cp -r references ~/.claude/skills/pubmed/
 
 **なし！** このスキルはPubMed E-utilities APIに直接アクセスするため、追加のパッケージは不要です。
 
+## Claude Web UIで使用する場合
+以下のDomainをAllowed Listに手動で追加する必要があります。
+```
+eutils.ncbi.nlm.nih.gov 
+esummary.ncbi.nlm.nih.gov 
+icite.od.nih.gov 
+www.ncbi.nlm.nih.gov
+```
+
+
 ## 📖 使用方法
 
 ### 基本的な検索
